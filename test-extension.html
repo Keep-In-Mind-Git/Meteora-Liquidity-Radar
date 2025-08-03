@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Extension</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .test-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .status.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .status.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .status.info {
+            background-color: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>Тест расширения</h1>
+        
+        <div class="status info">
+            <strong>Шаги для тестирования:</strong>
+            <ol>
+                <li>Перезагрузите расширение в chrome://extensions/</li>
+                <li>Откройте эту страницу</li>
+                <li>Нажмите на иконку расширения</li>
+                <li>Проверьте консоль браузера (F12)</li>
+            </ol>
+        </div>
+        
+        <div class="status info">
+            <strong>Проверка content script:</strong>
+            <p>Откройте консоль и найдите сообщение: "Content script загружен на странице: ..."</p>
+        </div>
+        
+        <div class="status info">
+            <strong>Тест на GMGN:</strong>
+            <p>Перейдите на <a href="https://gmgn.ai" target="_blank">https://gmgn.ai</a> и повторите тест</p>
+        </div>
+        
+        <div id="results"></div>
+    </div>
+
+    <script>
+        // Проверяем, доступен ли Chrome API
+        if (typeof chrome !== 'undefined' && chrome.runtime) {
+            document.getElementById('results').innerHTML = 
+                '<div class="status success">✅ Chrome API доступен</div>';
+        } else {
+            document.getElementById('results').innerHTML = 
+                '<div class="status error">❌ Chrome API недоступен</div>';
+        }
+        
+        // Логируем информацию о странице
+        console.log("Тестовая страница загружена:", window.location.href);
+        console.log("Chrome API доступен:", typeof chrome !== 'undefined');
+    </script>
+</body>
+</html> 

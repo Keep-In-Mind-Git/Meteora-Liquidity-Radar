@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Solana Liquidity Radar</title>
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+  <div id="sidebar-container">
+    <div class="tabs">
+      <button class="tab-btn active" id="tab-pools">Liquidity Pools</button>
+      <button class="tab-btn" id="tab-about">About</button>
+    </div>
+    <div id="tab-content-pools">
+      <div class="header-section">
+        <h1 class="section-title">Solana Liquidity Radar</h1>
+        <div class="token-info">
+          <div class="logo-placeholder"></div>
+          <div class="token-details">
+            <span class="token-name">Token Name</span>
+            <span class="token-addr">token addr</span>
+          </div>
+          <button class="refresh-button">Refresh</button>
+        </div>
+      </div>
+      <h1 class="section-title">Liquidity Pools</h1>
+      <div class="pools-section"></div>
+      <div class="sidebar-footer"></div>
+      <div id="feedback-modal" class="feedback-modal">
+        <div class="feedback-modal-content">
+          <span class="close-modal" id="closeFeedbackModal">×</span>
+          <h2>Предложить идею</h2>
+          <p>Напишите мне в <a href="https://t.me/nikita_ai_web3" target="_blank">Telegram</a> или отправьте email: <a href="mailto:nikita@keep-in-mind.ru">nikita@keep-in-mind.ru</a></p>
+        </div>
+      </div>
+    </div>
+    <div id="tab-content-about" style="display:none;">
+      <div class="about-block">
+        <h2 class="about-title">О разработчике</h2>
+        <p>Всем привет! Меня зовут Никита, я <span class="about-accent">Product Manager & CEO</span> своей команды разработки <span class="about-accent">Keep In Mind</span>.<br>
+        Это расширение я сделал для себя и готов делиться. Если у вас есть идеи по реализации, по тому, как докрутить это расширение, или идея для крипто-стартапа — смело пишите мне!<br><br>
+        <span class="about-accent">Telegram канал:</span> <a href="https://t.me/nikita_ai_web3" class="about-link" target="_blank">@nikita_ai_web3</a><br>
+        <span class="about-accent">Сайт команды:</span> <a href="https://keep-in-mind.ru" class="about-link" target="_blank">keep-in-mind.ru</a><br>
+        <span class="about-accent">Почта:</span> <a href="mailto:nikita.web3.startup@gmail.com" class="about-link">nikita.web3.startup@gmail.com</a>
+        </p>
+        <hr style="margin: 18px 0; border: none; border-top: 1px solid #23272A;">
+        <h2 class="about-title">About (EN)</h2>
+        <p>Hello! My name is Nikita, I am <span class="about-accent">Product Manager & CEO</span> and founder of the <span class="about-accent">Keep In Mind</span> dev team.<br>
+        I built this extension for myself and I’m happy to share it. If you have ideas for features, improvements, or a crypto startup — feel free to contact me!<br><br>
+        <span class="about-accent">Telegram channel:</span> <a href="https://t.me/nikita_ai_web3" class="about-link" target="_blank">@nikita_ai_web3</a><br>
+        <span class="about-accent">Team website:</span> <a href="https://keep-in-mind.ru" class="about-link" target="_blank">keep-in-mind.ru</a><br>
+        <span class="about-accent">Email:</span> <a href="mailto:nikita.web3.startup@gmail.com" class="about-link">nikita.web3.startup@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </div>
+  <script src="sidebar.js"></script>
+</body>
+</html>

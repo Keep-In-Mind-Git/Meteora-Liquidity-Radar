@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Solana Liquidity Radar",
+  "version": "1.0",
+  "description": "Минималистичный анализ ликвидности Solana DeFi.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://gmgn.ai/*",
+    "https://dlmm-api.meteora.ag/*",
+    "https://lite-api.jup.ag/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://gmgn.ai/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "side_panel": {
+    "default_path": "sidebar.html"
+  },
+  "action": {
+    "default_title": "Solana Liquidity Radar"
+  }
+}
